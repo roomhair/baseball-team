@@ -8,3 +8,5 @@ Thumbs.db
 
 # ログ
 *.log
+__pycache__/
+*.pyc
